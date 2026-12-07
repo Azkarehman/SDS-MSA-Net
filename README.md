@@ -31,7 +31,7 @@ Manual segmentation of brain tumors is slow, tedious and prone to error, and acc
 ## Architecture
 
 <p align="center">
-  <img src="fig/model.png" alt="SDS-MSA-Net architecture" width="100%">
+  <img src="fig/architecture.png" alt="SDS-MSA-Net architecture" width="100%">
 </p>
 
 ## Results on BraTS 2020
@@ -50,7 +50,7 @@ SDS-MSA-Net/
 ├── preprocess.py   # Crop, normalize and CLAHE-enhance BraTS FLAIR scans; build 3-region masks; save slices
 ├── train.py        # Data generator, SDS-MSA-Net model definition and training loop
 └── fig/
-    └── model.png   # Architecture diagram
+    └── architecture.png   # Architecture diagram
 ```
 
 ## Getting Started
